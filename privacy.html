@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>Privacy Policy - YT Uploader</h1>
-<p>Last updated: 6 December 2026</p>
+<p>Last updated: 7 December 2026</p>
 <p>YT Uploader is a private tool its operator uses to publish videos to YouTube channels the operator owns. This policy explains what Google user data it accesses and how that data is handled.</p>
 
 <h2>Data it accesses</h2>
@@ -20,17 +20,20 @@
 </ul>
 <p>It does not access Gmail, Contacts, Calendar, Drive or any other Google service.</p>
 
-<h2>How the data is stored</h2>
-<p>The OAuth refresh token is stored encrypted in the operator's password vault on the operator's own machine. Video files are read from the operator's local disk only for the length of an upload. No Google user data is stored on a server operated by a third party, and no copy of it is kept outside the operator's own devices.</p>
+<h2>Where the data is processed</h2>
+<p>YT Uploader runs in a hosted workspace that is operated for the operator, not on a personal computer. To publish a video, the video file is copied into that workspace, sent to YouTube through Google's API, and kept there until the operator deletes it. The Google user data the tool reads is used only to carry out the actions the operator asks for, and is not copied anywhere else.</p>
+
+<h2>Credentials</h2>
+<p>The tool signs in to Google with an OAuth refresh token held in a secured credential store. The token is used only to authenticate with Google's API on the operator's behalf.</p>
 
 <h2>How the data is used</h2>
 <p>Solely to carry out the upload, scheduling and metadata actions the operator requests. The data is not used for advertising or profiling, is not sold, and is not used to develop, improve or train generalised AI or machine learning models.</p>
 
 <h2>Sharing</h2>
-<p>No Google user data is shared with, sold to, or transferred to any third party, except as required to send a video to YouTube through Google's own API.</p>
+<p>No Google user data is shared with, sold to, or transferred to any third party, except to YouTube through Google's own API. Service providers that host the workspace process it only to run the tool for the operator.</p>
 
 <h2>Retention and deletion</h2>
-<p>Uploaded videos stay on the operator's YouTube channel until the operator deletes them. The OAuth refresh token is kept until it is revoked. The operator can revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, which ends YT Uploader's access immediately; after that the tool can no longer read or change anything in the account.</p>
+<p>Uploaded videos stay on the operator's YouTube channel until the operator deletes them. Video files copied into the workspace are kept there until the operator deletes them. The OAuth refresh token is kept until it is revoked. The operator can revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, which ends YT Uploader's access immediately; after that the tool can no longer read or change anything in the account.</p>
 
 <h2>Limited Use</h2>
 <p>YT Uploader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
